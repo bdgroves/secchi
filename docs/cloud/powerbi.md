@@ -1,5 +1,8 @@
 # A Power BI dashboard on the Azure copy
 
+> **The Azure copy is retired (2026-12-28)**: the trial account ended. This
+> report needs another copy to read from. See [cloud.md](../cloud.md).
+
 *Written 2026-10-21.* Power BI Desktop (free, Windows) reads secchi's Azure
 SQL Database directly. It doesn't read the 12 million raw readings. It reads
 six small summary tables that the sync rebuilds after every run (the "gold"

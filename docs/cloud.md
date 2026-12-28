@@ -1,5 +1,11 @@
 # secchi in SQL Server and Azure SQL Database
 
+> **The Azure copy is retired (2026-12-28).** It ran on a trial account, which
+> has ended. The sync last worked on 2026-11-19, and `cloud-azure.yml` is switched
+> off in GitHub Actions. The Azure parts below are kept as the record of how it
+> was done, and to redo it on another account. The SQL Server 2022 copy in CI
+> (`cloud.yml`) still runs.
+
 *Started 2026-10-21.* A practice migration: copy the whole store into SQL
 Server (local, in CI, then Azure SQL Database) and prove the copy matches,
 month by month. The parquet store stays the system of record; nothing here
