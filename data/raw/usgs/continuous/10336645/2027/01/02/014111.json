@@ -1,0 +1,380 @@
+{
+  "fetched_at": "2027-01-02T01:41:11.667572+00:00",
+  "source": "USGS",
+  "collection": "continuous",
+  "site_number": "10336645",
+  "site_name": "General Creek near Meeks Bay",
+  "feature_count": 15,
+  "parameter_codes": [
+    "00060",
+    "00065",
+    "00010",
+    "00300",
+    "63160",
+    "63680"
+  ],
+  "period": "PT6H",
+  "statistic_id": "00011",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "time_series_id": "57c025ea0fc84e44b9607579c10c9e22",
+        "monitoring_location_id": "USGS-10336645",
+        "parameter_code": "00060",
+        "statistic_id": "00011",
+        "time": "2027-01-02T01:00:00+00:00",
+        "value": "25.3",
+        "unit_of_measure": "ft^3/s",
+        "approval_status": "Provisional",
+        "qualifier": null,
+        "last_modified": "2027-01-02T01:40:17.938177+00:00",
+        "method_category": null
+      },
+      "id": "4b8c1af1-4f09-46b5-b1ad-11f469d0b3dd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.11850160904926,
+          39.05183076662493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time_series_id": "57c025ea0fc84e44b9607579c10c9e22",
+        "monitoring_location_id": "USGS-10336645",
+        "parameter_code": "00060",
+        "statistic_id": "00011",
+        "time": "2027-01-02T01:15:00+00:00",
+        "value": "24.9",
+        "unit_of_measure": "ft^3/s",
+        "approval_status": "Provisional",
+        "qualifier": null,
+        "last_modified": "2027-01-02T01:40:17.938177+00:00",
+        "method_category": null
+      },
+      "id": "fa911e7d-d765-471a-8a28-834571f681dc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.11850160904926,
+          39.05183076662493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time_series_id": "57c025ea0fc84e44b9607579c10c9e22",
+        "monitoring_location_id": "USGS-10336645",
+        "parameter_code": "00060",
+        "statistic_id": "00011",
+        "time": "2027-01-02T01:30:00+00:00",
+        "value": "24.5",
+        "unit_of_measure": "ft^3/s",
+        "approval_status": "Provisional",
+        "qualifier": null,
+        "last_modified": "2027-01-02T01:40:17.938177+00:00",
+        "method_category": null
+      },
+      "id": "5afeee2a-f4e8-4005-98f8-49bfaf805167",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.11850160904926,
+          39.05183076662493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time_series_id": "8ef792c9bab841638cc32e1c49dadd04",
+        "monitoring_location_id": "USGS-10336645",
+        "parameter_code": "00010",
+        "statistic_id": "00011",
+        "time": "2027-01-02T01:00:00+00:00",
+        "value": "0.0",
+        "unit_of_measure": "degC",
+        "approval_status": "Provisional",
+        "qualifier": null,
+        "last_modified": "2027-01-02T01:40:36.102246+00:00",
+        "method_category": "STNRD"
+      },
+      "id": "7e2a107b-c681-4c37-8d41-84a9368cd164",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.11850160904926,
+          39.05183076662493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time_series_id": "8ef792c9bab841638cc32e1c49dadd04",
+        "monitoring_location_id": "USGS-10336645",
+        "parameter_code": "00010",
+        "statistic_id": "00011",
+        "time": "2027-01-02T01:15:00+00:00",
+        "value": "0.0",
+        "unit_of_measure": "degC",
+        "approval_status": "Provisional",
+        "qualifier": null,
+        "last_modified": "2027-01-02T01:40:36.102246+00:00",
+        "method_category": "STNRD"
+      },
+      "id": "c898b788-b78f-4661-bd78-8f10f83269fb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.11850160904926,
+          39.05183076662493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time_series_id": "8ef792c9bab841638cc32e1c49dadd04",
+        "monitoring_location_id": "USGS-10336645",
+        "parameter_code": "00010",
+        "statistic_id": "00011",
+        "time": "2027-01-02T01:30:00+00:00",
+        "value": "0.0",
+        "unit_of_measure": "degC",
+        "approval_status": "Provisional",
+        "qualifier": null,
+        "last_modified": "2027-01-02T01:40:36.102246+00:00",
+        "method_category": "STNRD"
+      },
+      "id": "cd3a1423-5beb-41c6-ae9f-04d5d456d3f6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.11850160904926,
+          39.05183076662493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time_series_id": "99aafbdc02bb45b49c10fb7614d1c5ca",
+        "monitoring_location_id": "USGS-10336645",
+        "parameter_code": "63680",
+        "statistic_id": "00011",
+        "time": "2027-01-02T01:00:00+00:00",
+        "value": "0.6",
+        "unit_of_measure": "_FNU",
+        "approval_status": "Provisional",
+        "qualifier": null,
+        "last_modified": "2027-01-02T01:40:34.159761+00:00",
+        "method_category": "STNRD"
+      },
+      "id": "e7f22f84-bcc4-467e-b667-58a93063e2fd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.11850160904926,
+          39.05183076662493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time_series_id": "99aafbdc02bb45b49c10fb7614d1c5ca",
+        "monitoring_location_id": "USGS-10336645",
+        "parameter_code": "63680",
+        "statistic_id": "00011",
+        "time": "2027-01-02T01:15:00+00:00",
+        "value": "0.6",
+        "unit_of_measure": "_FNU",
+        "approval_status": "Provisional",
+        "qualifier": null,
+        "last_modified": "2027-01-02T01:40:34.159761+00:00",
+        "method_category": "STNRD"
+      },
+      "id": "1645e6ab-f7ca-481c-bc27-0c2ac90368a8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.11850160904926,
+          39.05183076662493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time_series_id": "99aafbdc02bb45b49c10fb7614d1c5ca",
+        "monitoring_location_id": "USGS-10336645",
+        "parameter_code": "63680",
+        "statistic_id": "00011",
+        "time": "2027-01-02T01:30:00+00:00",
+        "value": "0.6",
+        "unit_of_measure": "_FNU",
+        "approval_status": "Provisional",
+        "qualifier": null,
+        "last_modified": "2027-01-02T01:40:34.159761+00:00",
+        "method_category": "STNRD"
+      },
+      "id": "a1f5c155-0332-4173-88a7-6013b891f190",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.11850160904926,
+          39.05183076662493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time_series_id": "a3a27f92f71f4ade85c7800d8172e54f",
+        "monitoring_location_id": "USGS-10336645",
+        "parameter_code": "63160",
+        "statistic_id": "00011",
+        "time": "2027-01-02T01:00:00+00:00",
+        "value": "6256.02",
+        "unit_of_measure": "ft",
+        "approval_status": "Provisional",
+        "qualifier": null,
+        "last_modified": "2027-01-02T01:40:32.967888+00:00",
+        "method_category": "UNKWN"
+      },
+      "id": "72ac23b2-efdf-4c22-a4e3-b6ee71d400de",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.11850160904926,
+          39.05183076662493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time_series_id": "a3a27f92f71f4ade85c7800d8172e54f",
+        "monitoring_location_id": "USGS-10336645",
+        "parameter_code": "63160",
+        "statistic_id": "00011",
+        "time": "2027-01-02T01:15:00+00:00",
+        "value": "6256.01",
+        "unit_of_measure": "ft",
+        "approval_status": "Provisional",
+        "qualifier": null,
+        "last_modified": "2027-01-02T01:40:32.967888+00:00",
+        "method_category": "UNKWN"
+      },
+      "id": "7ca72c6e-c40f-440e-9ff3-46674bdb32cb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.11850160904926,
+          39.05183076662493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time_series_id": "a3a27f92f71f4ade85c7800d8172e54f",
+        "monitoring_location_id": "USGS-10336645",
+        "parameter_code": "63160",
+        "statistic_id": "00011",
+        "time": "2027-01-02T01:30:00+00:00",
+        "value": "6256.00",
+        "unit_of_measure": "ft",
+        "approval_status": "Provisional",
+        "qualifier": null,
+        "last_modified": "2027-01-02T01:40:32.967888+00:00",
+        "method_category": "UNKWN"
+      },
+      "id": "45e5f084-cf7b-4e55-a3b9-7484f43fac21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.11850160904926,
+          39.05183076662493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time_series_id": "fb62a177ad28485584625d41cbb24ac2",
+        "monitoring_location_id": "USGS-10336645",
+        "parameter_code": "00065",
+        "statistic_id": "00011",
+        "time": "2027-01-02T01:00:00+00:00",
+        "value": "1.71",
+        "unit_of_measure": "ft",
+        "approval_status": "Provisional",
+        "qualifier": null,
+        "last_modified": "2027-01-02T01:40:21.020828+00:00",
+        "method_category": "UNKWN"
+      },
+      "id": "187b48c2-cead-4201-8212-f6318f3a66f3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.11850160904926,
+          39.05183076662493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time_series_id": "fb62a177ad28485584625d41cbb24ac2",
+        "monitoring_location_id": "USGS-10336645",
+        "parameter_code": "00065",
+        "statistic_id": "00011",
+        "time": "2027-01-02T01:15:00+00:00",
+        "value": "1.70",
+        "unit_of_measure": "ft",
+        "approval_status": "Provisional",
+        "qualifier": null,
+        "last_modified": "2027-01-02T01:40:21.020828+00:00",
+        "method_category": "UNKWN"
+      },
+      "id": "ae03fabf-a62f-4f9a-9f56-abff8ba98dd2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.11850160904926,
+          39.05183076662493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time_series_id": "fb62a177ad28485584625d41cbb24ac2",
+        "monitoring_location_id": "USGS-10336645",
+        "parameter_code": "00065",
+        "statistic_id": "00011",
+        "time": "2027-01-02T01:30:00+00:00",
+        "value": "1.69",
+        "unit_of_measure": "ft",
+        "approval_status": "Provisional",
+        "qualifier": null,
+        "last_modified": "2027-01-02T01:40:21.020828+00:00",
+        "method_category": "UNKWN"
+      },
+      "id": "6ce53535-f24a-4368-a767-aae3c29842e5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.11850160904926,
+          39.05183076662493
+        ]
+      }
+    }
+  ]
+}
